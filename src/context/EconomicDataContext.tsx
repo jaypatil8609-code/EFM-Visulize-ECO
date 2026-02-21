@@ -105,6 +105,18 @@ const initialData: EconomicDataPoint[] = [
   { year: 2022, country: "United Kingdom", gdp: 4.1, inflation: 9.1, unemployment: 3.7 },
   { year: 2023, country: "United Kingdom", gdp: 0.1, inflation: 7.3, unemployment: 4.0 },
   { year: 2024, country: "United Kingdom", gdp: 1.1, inflation: 2.6, unemployment: 4.2 },
+
+  // Pakistan
+  { year: 2015, country: "Pakistan", gdp: 4.1, inflation: 4.5, unemployment: 3.6 },
+  { year: 2016, country: "Pakistan", gdp: 4.6, inflation: 2.9, unemployment: 3.8 },
+  { year: 2017, country: "Pakistan", gdp: 5.3, inflation: 4.1, unemployment: 3.9 },
+  { year: 2018, country: "Pakistan", gdp: 5.8, inflation: 3.9, unemployment: 4.0 },
+  { year: 2019, country: "Pakistan", gdp: 0.4, inflation: 6.7, unemployment: 4.8 },
+  { year: 2020, country: "Pakistan", gdp: -0.9, inflation: 10.7, unemployment: 6.6 },
+  { year: 2021, country: "Pakistan", gdp: 6.0, inflation: 9.5, unemployment: 6.3 },
+  { year: 2022, country: "Pakistan", gdp: 6.2, inflation: 12.3, unemployment: 6.2 },
+  { year: 2023, country: "Pakistan", gdp: 0.5, inflation: 29.2, unemployment: 8.5 },
+  { year: 2024, country: "Pakistan", gdp: 2.4, inflation: 23.0, unemployment: 8.0 },
 ];
 
 export function EconomicDataProvider({ children }: { children: ReactNode }) {
